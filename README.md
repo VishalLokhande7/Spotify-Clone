@@ -208,9 +208,7 @@ During this project, I gained practical experience in:
 
 🎓 **B.Tech Computer Engineering Student**
 
-💻 **Full Stack Development | Frontend Development | Machine Learning**
-
-🧠 **Data Structures & Algorithms Enthusiast**
+💻 Full Stack Development | 🧠 Data Structures & Algorithms | 🤖 Exploring AI & ML
 
 🌱 Passionate about building modern, responsive, and user-friendly web applications while continuously learning new technologies.
 
